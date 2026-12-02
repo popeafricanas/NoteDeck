@@ -1,0 +1,137 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+		0A6E6D3C590F88E8EFE82FFB /* BlockTextView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50885B86C2B3E87D63DEDFD8 /* BlockTextView.swift */; };
+		088D5B2CFEFA8DF0D5CD4655 /* FormatToolbar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E3C33A69373E90592538797 /* FormatToolbar.swift */; };
+		3399DDF029277511FA7E7A1A /* HotKeys.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D890649EB3BF65735D3C585 /* HotKeys.swift */; };
+		8468F68BAA19F93C1B0C1A16 /* ImageViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4A56655C9D80FD30C9ADCB1 /* ImageViews.swift */; };
+		E8DA2245552D95739926800B /* Note.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BCEE9E1960069468CDDF5F5 /* Note.swift */; };
+		FE15D0712FFA70CAFB261BBF /* NoteDeckApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA8AAD04FB95AF8150AB20A4 /* NoteDeckApp.swift */; };
+		6EBD874C1AC2485B2836FFE4 /* NoteEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5DAD86889C47255AB417C0F /* NoteEditorView.swift */; };
+		7954E6B4A4ADAF006EBF9DE4 /* NoteStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1FBAC7D6A0FD733F84442A4 /* NoteStore.swift */; };
+		89B97D85360B226E46E947F6 /* QuickAddPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 80BFA214D3EA68FF4E148CB9 /* QuickAddPanel.swift */; };
+		5429919AEAFB172C6444341F /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7FADCE281FCF2B279C666938 /* SettingsView.swift */; };
+		FB39DE15EB42D6652199475F /* SidebarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 050A1272A3E19B0443ED0DF4 /* SidebarView.swift */; };
+		D97DE5DC4F9E96F5E9C499A9 /* Styles.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8524C95BC68B202CF644771C /* Styles.swift */; };
+		50885B86C2B3E87D63DEDFD8 /* BlockTextView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "BlockTextView.swift"; sourceTree = "<group>"; };
+		0E3C33A69373E90592538797 /* FormatToolbar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FormatToolbar.swift"; sourceTree = "<group>"; };
+		8D890649EB3BF65735D3C585 /* HotKeys.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "HotKeys.swift"; sourceTree = "<group>"; };
+		C4A56655C9D80FD30C9ADCB1 /* ImageViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ImageViews.swift"; sourceTree = "<group>"; };
+		6BCEE9E1960069468CDDF5F5 /* Note.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Note.swift"; sourceTree = "<group>"; };
+		FA8AAD04FB95AF8150AB20A4 /* NoteDeckApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "NoteDeckApp.swift"; sourceTree = "<group>"; };
+		C5DAD86889C47255AB417C0F /* NoteEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "NoteEditorView.swift"; sourceTree = "<group>"; };
+		A1FBAC7D6A0FD733F84442A4 /* NoteStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "NoteStore.swift"; sourceTree = "<group>"; };
+		80BFA214D3EA68FF4E148CB9 /* QuickAddPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "QuickAddPanel.swift"; sourceTree = "<group>"; };
+		7FADCE281FCF2B279C666938 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SettingsView.swift"; sourceTree = "<group>"; };
+		050A1272A3E19B0443ED0DF4 /* SidebarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SidebarView.swift"; sourceTree = "<group>"; };
+		8524C95BC68B202CF644771C /* Styles.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Styles.swift"; sourceTree = "<group>"; };
+		7B317B44935B5652E9A0EA11 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		DB53282CCD2249D02EA28F86 /* NoteDeck.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = NoteDeck.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		EA8594C83D82D703505DFABE /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (
+			); runOnlyForDeploymentPostprocessing = 0; };
+		A2772EB5676ED2B691193947 = {isa = PBXGroup; children = (
+				E4EA6C328EF37544E1920088 /* NoteDeck */,
+				8241ED42B56CC1DA7F726566 /* Products */,
+			); sourceTree = "<group>"; };
+		E4EA6C328EF37544E1920088 /* NoteDeck */ = {isa = PBXGroup; children = (
+				50885B86C2B3E87D63DEDFD8 /* BlockTextView.swift */,
+				0E3C33A69373E90592538797 /* FormatToolbar.swift */,
+				8D890649EB3BF65735D3C585 /* HotKeys.swift */,
+				C4A56655C9D80FD30C9ADCB1 /* ImageViews.swift */,
+				6BCEE9E1960069468CDDF5F5 /* Note.swift */,
+				FA8AAD04FB95AF8150AB20A4 /* NoteDeckApp.swift */,
+				C5DAD86889C47255AB417C0F /* NoteEditorView.swift */,
+				A1FBAC7D6A0FD733F84442A4 /* NoteStore.swift */,
+				80BFA214D3EA68FF4E148CB9 /* QuickAddPanel.swift */,
+				7FADCE281FCF2B279C666938 /* SettingsView.swift */,
+				050A1272A3E19B0443ED0DF4 /* SidebarView.swift */,
+				8524C95BC68B202CF644771C /* Styles.swift */,
+				7B317B44935B5652E9A0EA11 /* Info.plist */,
+			); path = NoteDeck; sourceTree = "<group>"; };
+		8241ED42B56CC1DA7F726566 /* Products */ = {isa = PBXGroup; children = (
+				DB53282CCD2249D02EA28F86 /* NoteDeck.app */,
+			); name = Products; sourceTree = "<group>"; };
+		548D5BD51BCDD57696F7423A /* NoteDeck */ = {isa = PBXNativeTarget; buildConfigurationList = 710E4C902EAB327A675B770E; buildPhases = (
+				80DAA310FC779194862C0D32 /* Sources */,
+				EA8594C83D82D703505DFABE /* Frameworks */,
+				16B6DB84760A9CCAF0F0E448 /* Resources */,
+			); buildRules = (
+			); dependencies = (
+			); name = NoteDeck; productName = NoteDeck; productReference = DB53282CCD2249D02EA28F86 /* NoteDeck.app */; productType = "com.apple.product-type.application"; };
+		D6A7359F188B6586802449A1 /* Project object */ = {isa = PBXProject; attributes = {BuildIndependentTargetsInParallel = 1; LastSwiftUpdateCheck = 1500; LastUpgradeCheck = 1500; }; buildConfigurationList = AC4D63F12EBBDCB32DFBA89F; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (
+				en,
+				Base,
+			); mainGroup = A2772EB5676ED2B691193947; productRefGroup = 8241ED42B56CC1DA7F726566 /* Products */; projectDirPath = ""; projectRoot = ""; targets = (
+				548D5BD51BCDD57696F7423A /* NoteDeck */,
+			); };
+		16B6DB84760A9CCAF0F0E448 /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (
+			); runOnlyForDeploymentPostprocessing = 0; };
+		80DAA310FC779194862C0D32 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (
+				0A6E6D3C590F88E8EFE82FFB /* BlockTextView.swift in Sources */,
+				088D5B2CFEFA8DF0D5CD4655 /* FormatToolbar.swift in Sources */,
+				3399DDF029277511FA7E7A1A /* HotKeys.swift in Sources */,
+				8468F68BAA19F93C1B0C1A16 /* ImageViews.swift in Sources */,
+				E8DA2245552D95739926800B /* Note.swift in Sources */,
+				FE15D0712FFA70CAFB261BBF /* NoteDeckApp.swift in Sources */,
+				6EBD874C1AC2485B2836FFE4 /* NoteEditorView.swift in Sources */,
+				7954E6B4A4ADAF006EBF9DE4 /* NoteStore.swift in Sources */,
+				89B97D85360B226E46E947F6 /* QuickAddPanel.swift in Sources */,
+				5429919AEAFB172C6444341F /* SettingsView.swift in Sources */,
+				FB39DE15EB42D6652199475F /* SidebarView.swift in Sources */,
+				D97DE5DC4F9E96F5E9C499A9 /* Styles.swift in Sources */,
+			); runOnlyForDeploymentPostprocessing = 0; };
+		E4F48ED8A0F37272F3B8ECE2 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = NoteDeck/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/../Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = local.notedeck.app;
+				PRODUCT_NAME = NoteDeck;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			}; name = Debug; };
+		E4931CEBE8F336DFB9CF52BD /* Release */ = {isa = XCBuildConfiguration; buildSettings = {
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = NoteDeck/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/../Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = local.notedeck.app;
+				PRODUCT_NAME = NoteDeck;
+			}; name = Release; };
+		64709C05FD3E8D2FCB9AC2AD /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			}; name = Debug; };
+		03E09CFA6F3B6CA7574DF724 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			}; name = Release; };
+		710E4C902EAB327A675B770E /* Build configuration list for PBXNativeTarget "NoteDeck" */ = {isa = XCConfigurationList; buildConfigurations = (
+				E4F48ED8A0F37272F3B8ECE2 /* Debug */,
+				E4931CEBE8F336DFB9CF52BD /* Release */,
+			); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		AC4D63F12EBBDCB32DFBA89F /* Build configuration list for PBXProject "NoteDeck" */ = {isa = XCConfigurationList; buildConfigurations = (
+				64709C05FD3E8D2FCB9AC2AD /* Debug */,
+				03E09CFA6F3B6CA7574DF724 /* Release */,
+			); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+	};
+	rootObject = D6A7359F188B6586802449A1 /* Project object */;
+}
